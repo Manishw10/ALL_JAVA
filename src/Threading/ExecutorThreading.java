@@ -26,7 +26,7 @@ public class ExecutorThreading {
 //
 //            list.add(executor.submit(task));
 //        }
-
+/*Race condition*/
             for (int i = 0; i < 5; i++) {
 
                 executor.submit(() -> {
