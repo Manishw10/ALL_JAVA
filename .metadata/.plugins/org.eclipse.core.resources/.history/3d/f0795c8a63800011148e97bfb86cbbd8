@@ -1,0 +1,18 @@
+package com;
+
+import java.io.FileReader;
+
+public class ExceptionHandling {
+	public static void main(String[] args) {
+		
+		
+		FileReader fread=new FileReader("a.txt");
+	
+			
+		
+		
+	}
+	
+
+	
+}
